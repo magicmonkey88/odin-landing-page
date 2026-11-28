@@ -71,8 +71,9 @@ footer p {
 }
 
 .adventure-cards figure {
-  width: 200px;
-  margin: 0 100px;
+  width: 300px;
+  margin: 0;
+  text-align: center;
 }
 
 .adventure-cards img {
@@ -152,8 +153,9 @@ footer p {
 
 .adventure-cards {
   display: flex;
-  flex-wrap: wrap;
   justify-content: center;
+  flex-wrap: wrap;
+  gap: 32px;
 }
 
 .adventure-cards h3 {
